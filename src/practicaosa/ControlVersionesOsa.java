@@ -12,5 +12,6 @@ public class ControlVersionesOsa {
         int numero = teclado.nextInt();
         System.out.println("El número introducido es: " + numero);
         teclado.close();
+        System.out.println("Cambio realizado desde GitHub");
     }
 }
